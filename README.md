@@ -1,5 +1,8 @@
 # Medical Insurance Cost Prediction using Linear Regression
 
+## 🚀 Live Demo
+👉 Try the app here: **https://your-streamlit-link.streamlit.app**
+
 ## 📌 Project Overview
 This project predicts medical insurance costs based on personal and lifestyle factors using Linear Regression. The model is trained using a real-world medical insurance dataset and deployed as an interactive web application.
 
